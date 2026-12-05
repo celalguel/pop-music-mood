@@ -2,9 +2,6 @@
 
 A small data analysis in R: How has the emotional tone of popular music changed between 1960 and 2019?
 
-chart
-ggsave("pop_music_mood.png", chart, width = 8, height = 6, dpi = 300)
-
 
 ## Research question
 
